@@ -13,34 +13,44 @@
 
 **`function [SF] = sf_generate(polynomial_deg)`**   
 
-**Input:** `polynomial_deg`is the dimension of the polynomial space we want to use.
+**Input:** 
+* `polynomial_deg`is the dimension of the polynomial space we want to use.
 
-**Output:** `SF`is a matrix which represents in the i-th column the shape function on the i-th node of the reference cell. The shape function is just an element of our polynomial space, therefore a polynomial. That is why we can represent the function just as a vector of the coefficients. 
+**Output:** 
+* `SF`is a matrix which represents in the i-th column the shape function on the i-th node of the reference cell. The shape function is just an element of our polynomial space, therefore a polynomial. That is why we can represent the function just as a vector of the coefficients. 
 
 ***
 
 **`function [dx_SF , dy_SF] = sf_derivate(SF)`**   
 
-**Input:** `SF`is the output of our function `sf_generate(polynomial_deg)`. Therefore SF is just a matrix which represents the shape functions on a reference cell.
+**Input:** 
+* `SF`is the output of our function `sf_generate(polynomial_deg)`. Therefore SF is just a matrix which represents the shape functions on a reference cell.
 
-**Output:** `dx_SF`and `dy_SF` are two matrices of the same shape like `SF` but contain the coefficients of the derivates.
+**Output:** 
+* `dx_SF`and `dy_SF` are two matrices of the same shape like `SF` but contain the coefficients of the derivates.
 
 
 # 3. **STIFFNESS MATRIX**
 
 **`function [SM] = sm_assemble_global(cell_counter, SF)`**   
 
-**Input:** `cell_counter`is the number of columns of the matrix `cell`. `SF`is the matrix of the shape functions on the reference cell.
+**Input:** 
+* `cell_counter`is the number of columns of the matrix `cell`. 
+* `SF`is the matrix of the shape functions on the reference cell.
 
-**Output:** `SM`is the stiffness matrix of our finite element method.
+**Output:** 
+* `SM`is the stiffness matrix of our finite element method.
 
 # 4. **NODE**
 
 **`function [node] = node_generate(polynomial_deg, mesh_size)`**   
 
-**Input:** `polynomial_deg`is the dimension of the polynomial space. `mesh_size`is the side length of a cell.
+**Input:** 
+* `polynomial_deg`is the dimension of the polynomial space. 
+* `mesh_size`is the side length of a cell.
 
-**Output:** `node`is a matrix which contains the x and y value's of a node. The nodes are ordered in lexicographical order. 
+**Output:** 
+* `node`is a matrix which contains the x and y value's of a node. The nodes are ordered in lexicographical order. 
 
 ***
 
