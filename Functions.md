@@ -34,4 +34,25 @@ The 2nd matrix is a `cell` matrix. The i-th column represents the i-th cell in l
 
 # 4. **NODE**
 
+**`function [node] = node_generate(polynomial_deg, mesh_size)`**   
+
+**Input:** `polynomial_deg`is the dimension of the polynomial space. `mesh_size`is the side length of a cell.
+
+**Output:** `node`is a matrix which contains the x and y value's of a node. The nodes are ordered in lexicographical order. 
+
+***
+
+**`function [cell_nr, shape_function] = node_basis(node_number, vertex, cell, node, polynomial_deg)`**   
+
+**Input:** 
+* `node_number`is the number of the node we want to obtain the shape function for.
+* `vertex` is the vertex matrix
+* `cell` is the cell matrix
+* `node`is the node matrix
+* `polynomial_deg`is the dimension of polynomial space
+
+**Output:** 
+* `cell_nr` is a vector containing the number of cells which contain the node with number `node_number` 
+* `shape_function` is a matrix containing for each cell the shape function on that node.
+
 # 5. **LINEAR SYSTEM SOLVER**
