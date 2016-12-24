@@ -55,4 +55,14 @@ The 2nd matrix is a `cell` matrix. The i-th column represents the i-th cell in l
 * `cell_nr` is a vector containing the number of cells which contain the node with number `node_number` 
 * `shape_function` is a matrix containing for each cell the shape function on that node.
 
-# 5. **LINEAR SYSTEM SOLVER**
+# 5. **RIGHT HAND SIDE**
+
+# 6. **LINEAR SYSTEM SOLVER**
+
+# 7. **TESTING**
+
+# 8. **ERROR ANALYSIS**
+
+# 9. **MODEL**
+
+# 10. ** HELP FUNCTIONS **
