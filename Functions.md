@@ -65,4 +65,4 @@ The 2nd matrix is a `cell` matrix. The i-th column represents the i-th cell in l
 
 # 9. **MODEL**
 
-# 10. ** HELP FUNCTIONS **
+# 10. **HELP FUNCTIONS**
