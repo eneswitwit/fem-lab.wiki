@@ -26,6 +26,12 @@ The 2nd matrix is a `cell` matrix. The i-th column represents the i-th cell in l
 
 # 3. **STIFFNESS MATRIX**
 
+**`function [SM] = sm_assemble_global(cell_counter, SF)`**   
+
+**Input:** `cell_counter`is the number of columns of the matrix `cell`. `SF`is the matrix of the shape functions on the reference cell.
+
+**Output:** `SM`is the stiffness matrix of our finite element method.
+
 # 4. **NODE**
 
 # 5. **LINEAR SYSTEM SOLVER**
