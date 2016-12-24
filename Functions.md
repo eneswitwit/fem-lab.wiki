@@ -15,6 +15,14 @@ The 2nd matrix is a `cell` matrix. The i-th column represents the i-th cell in l
 
 **Output:** `SF`is a matrix which represents in the i-th column the shape function on the i-th node of the reference cell. The shape function is just an element of our polynomial space, therefore a polynomial. That is why we can represent the function just as a vector of the coefficients. 
 
+***
+
+**`function [dx_SF , dy_SF] = sf_derivate(SF)`**   
+
+**Input:** `SF`is the output of our function `sf_generate(polynomial_deg)`. Therefore SF is just a matrix which represents the shape functions on a reference cell.
+
+**Output:** `SF`is a matrix which represents in the i-th column the shape function on the i-th node of the reference cell. The shape function is just an element of our polynomial space, therefore a polynomial. That is why we can represent the function just as a vector of the coefficients. 
+
 
 # 3. **STIFFNESS MATRIX**
 
